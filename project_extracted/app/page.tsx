@@ -78,7 +78,7 @@ export default function HomePage() {
               <div className="mb-4 flex flex-wrap items-center gap-2">
                 <Badge variant="secondary">
                   <GraduationCap className="mr-1 h-3 w-3" />
-                  Курсовая работа
+                  Практическая работа
                 </Badge>
                 <Badge variant="outline" className="text-muted-foreground">
                   ИрГУПС — ФУТиИТ
@@ -144,7 +144,7 @@ export default function HomePage() {
               <div>
                 <h2 className="text-2xl font-bold tracking-tight">О проекте</h2>
                 <p className="mt-4 text-muted-foreground">
-                  Курсовая работа выполнена в Иркутском государственном университете путей сообщения (ИрГУПС)
+                  Практическая работа выполнена в Иркутском государственном университете путей сообщения (ИрГУПС)
                   на факультете Управления на транспорте и информационных технологий.
                   Здесь собрана информация об основных компонентах компьютера,
                   их характеристиках и функциях.

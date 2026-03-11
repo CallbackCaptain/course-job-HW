@@ -24,7 +24,7 @@ export function Footer() {
               <span className="text-lg font-semibold tracking-tight">PC Hardware</span>
             </Link>
             <p className="mt-4 text-sm text-muted-foreground">
-              Курсовая работа по аппаратному обеспечению компьютеров. ИрГУПС, ФУТиИТ, группа ИС.1-24-1 (заоч.)
+              Практическая работа по аппаратному обеспечению компьютеров. ИрГУПС, ФУТиИТ, группа ИС.1-24-1 (заоч.)
             </p>
           </div>
 
@@ -66,7 +66,7 @@ export function Footer() {
         </div>
 
         <div className="mt-8 border-t border-border pt-8 text-center text-sm text-muted-foreground">
-          <p>2026 PC Hardware Guide. Курсовая работа — ИрГУПС, ФУТиИТ.</p>
+          <p>2026 PC Hardware Guide. Практическая работа — ИрГУПС, ФУТиИТ.</p>
         </div>
       </div>
     </footer>
